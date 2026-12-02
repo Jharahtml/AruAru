@@ -382,7 +382,7 @@ btnEliminar.addEventListener("click", () => {
     }
 
 
-    /* Salir si no hay palabras seleccionadas */
+    /* Salir*/
 
     if (ideasSeleccionadas.length === 0) {
 
